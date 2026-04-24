@@ -1,0 +1,6 @@
+@ApiImagenesJorge_HostAddress = http://localhost:5221
+
+GET {{ApiImagenesJorge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
